@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-luhn-bin-inspector",
+  "version": "1.0.0",
+  "description": "Payment card Luhn validator & major network IIN/BIN prefix classifier (Visa/MC/Meeza).",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
